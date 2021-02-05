@@ -1,1 +1,2 @@
-Welcome to the OhjelmointiTA2 wiki!
+# Python sovelluskehittäjän työasema
+Wiki-sivuilla kerrotaan, millä tavalla python-tulkki, Visual Studio Code ja sen laajennukset asennetaan ja konfiguroidaan toimivaksi kokonaisuudeksi.
